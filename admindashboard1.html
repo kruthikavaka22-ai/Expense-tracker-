@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⚙️ Admin Dashboard</h1>
+    <p>Welcome, Administrator!</p>
+
+    <div class="card">
+        <div class="stat">
+            <h3>Total Registered Users</h3>
+            <h2 id="totalUsers">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Currently Logged In</h3>
+            <h2 id="activeUsers">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Total Login Count</h3>
+            <h2 id="totalLogins">0</h2>
+        </div>
+
+        <div class="stat">
+            <h3>Total Transactions</h3>
+            <h2 id="totalTransactions">0</h2>
+        </div>
+    </div>
+
+    <h2>Registered Users</h2>
+    <div id="userList"></div>
+
+    <hr>
+
+    <h2>Website Settings</h2>
+
+    <input type="text" id="siteTitle"
+           placeholder="Website Name">
+
+    <input type="text" id="siteTagline"
+           placeholder="Website Tagline">
+
+    <input type="color" id="siteColor">
+
+    <textarea id="siteNotice"
+              placeholder="Enter website notice"
+              rows="3"></textarea>
+
+    <button onclick="saveWebsite()">Save Website Changes</button>
+
+    <button onclick="refreshAdmin()">Refresh Dashboard</button>
+
+    <button class="logout" onclick="logout()">Logout</button>
+
+</div>
+
+<script src="storage1.js"></script>
+<script src="auth1.js"></script>
+<script src="admin1.js"></script>
+
+</body>
+</html>
